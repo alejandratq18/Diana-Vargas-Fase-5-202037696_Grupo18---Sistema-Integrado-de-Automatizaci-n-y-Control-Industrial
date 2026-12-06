@@ -39,3 +39,5 @@ Implementa una consulta segura de registros del sensor BME680 mediante un diccio
 ## Objetivo del Proyecto
 
 Desarrollar soluciones de software aplicadas a la automatización industrial utilizando estructuras de datos, programación en Python y herramientas de control de versiones para garantizar organización, trazabilidad y calidad del código.
+
+Actualización realizada mediante Git Bash para evidenciar el control de versiones del proyecto.
