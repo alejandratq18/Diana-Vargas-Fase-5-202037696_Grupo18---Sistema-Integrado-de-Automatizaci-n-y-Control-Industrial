@@ -6,7 +6,7 @@ Este repositorio reúne los desarrollos realizados para la Fase 5 de Ingeniería
 
 ## Integrantes y Roles Técnicos (Grupo 18)
 
-- **Revisor de Calidad:** Diana Vargas
+- **Líder de Integración y la totalidad de los roles técnicos (Auditor PEP 8, Redactor Técnico y Revisor de Calidad) , :** Diana Vargas
 
 ## Estructura del Repositorio
 
